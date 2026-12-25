@@ -1,2 +1,8 @@
 # danmu-api-adapter
-LazyCat adapter for huangxd-/danmu_api (Cloner eb764525aea4a5891c129c50803be81ef286167fd5b017b2b786cbd0ed9d5d22)
+
+LogVar 弹幕 API（从 AXY520/lazycat-autopublish 灰度迁移试点）。
+
+- **商店包名**：`cloud.lazycat.app.danmu-api`
+- **上游项目**：https://hub.docker.com/r/logvar/danmu-api
+- **镜像来源**：`docker.io/logvar/danmu-api`（OCI 源）
+- **发布引擎**：`lazycat-adapter/lazycat-action@v1`（`compat_check: strict`）
