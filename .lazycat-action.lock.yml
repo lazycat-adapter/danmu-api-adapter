@@ -1,0 +1,25 @@
+version: 2
+source:
+    kind: oci
+    version: 1.22.5
+    ref: docker.io/logvar/danmu-api:1.22.5
+    revision: sha256:8381a1a3f47c8b1a8976d77c63634feba9cbf72dd5964365e83f4e2a1b15668e
+    tag: 1.22.5
+    image: docker.io/logvar/danmu-api
+fingerprint: sha256:a17c6abf4bc6ffd6dbb9d76284d1349a22d3777074b3cea5bd8cebd2a5a9a8b0
+status: packaged
+images:
+    - id: danmu
+      source_ref: docker.io/logvar/danmu-api:1.22.5@sha256:8381a1a3f47c8b1a8976d77c63634feba9cbf72dd5964365e83f4e2a1b15668e
+      source_digest: sha256:8381a1a3f47c8b1a8976d77c63634feba9cbf72dd5964365e83f4e2a1b15668e
+      runtime_ref: registry.lazycat.cloud/peter/logvar/danmu-api:9751886d8c83cc39
+application:
+    package: cloud.lazycat.app.danmu-api
+    version: 1.22.6
+    lpk_sha256: fb62377661d15a017f03801195bb793b52126183262e80cdd31bcea904f2791d
+    changelog: |-
+        <!-- lang:zh -->
+        同步上游 Docker 镜像 `logvar/danmu-api:1.22.5` 至懒猫商店版本 1.22.6。
+        <!-- lang:en -->
+        Update upstream Docker image `logvar/danmu-api:1.22.5` to LazyCat Store version 1.22.6.
+packaged_at: 2026-12-25T19:57:06.355205171Z

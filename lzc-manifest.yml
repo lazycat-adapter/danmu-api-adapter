@@ -10,7 +10,6 @@ usage: |
   - 数据保存在 /lzcapp/var 下，升级/重启不会丢失
   - 默认访问令牌 TOKEN=87654321，可在管理界面或部署参数中修改
   - 本应用仅提供弹幕查询、匹配与接口转换服务，不提供视频播放内容，也不内置影视资源
-
 application:
   subdomain: danmu-api
   multi_instance: false
@@ -22,10 +21,10 @@ application:
     - location: /
       backend: http://danmu.cloud.lazycat.app.danmu-api.lzcapp:9321
       disable_trim_location: true
-
 services:
   danmu:
-    image: registry.lazycat.cloud/aixinyin/logvar/danmu-api:3b743c3df69e140e
+    # upstream: docker.io/logvar/danmu-api:1.22.5@sha256:8381a1a3f47c8b1a8976d77c63634feba9cbf72dd5964365e83f4e2a1b15668e
+    image: registry.lazycat.cloud/peter/logvar/danmu-api:9751886d8c83cc39
     binds:
       - /lzcapp/var/config:/app/config
       - /lzcapp/var/cache:/app/.cache
