@@ -23,8 +23,8 @@ application:
       disable_trim_location: true
 services:
   danmu:
-    # upstream: docker.io/logvar/danmu-api:1.22.5@sha256:8381a1a3f47c8b1a8976d77c63634feba9cbf72dd5964365e83f4e2a1b15668e
-    image: registry.lazycat.cloud/peter/logvar/danmu-api:9751886d8c83cc39
+    # upstream: docker.io/logvar/danmu-api:1.23.0@sha256:fb9989cfc8816eaa7a04897262fc212dbef47400d9619e45e78a0cc2f5d208b8
+    image: registry.lazycat.cloud/peter/logvar/danmu-api:228bb0742bbfc4ef
     binds:
       - /lzcapp/var/config:/app/config
       - /lzcapp/var/cache:/app/.cache
