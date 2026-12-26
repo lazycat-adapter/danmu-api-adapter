@@ -7,7 +7,7 @@ source:
     tag: 1.23.0
     image: docker.io/logvar/danmu-api
 fingerprint: sha256:78fef818183de270b790ed60416bbb96772e2fe780433d672e60bcd7bc47ad35
-status: packaged
+status: submitted
 images:
     - id: danmu
       source_ref: docker.io/logvar/danmu-api:1.23.0@sha256:fb9989cfc8816eaa7a04897262fc212dbef47400d9619e45e78a0cc2f5d208b8
@@ -39,3 +39,18 @@ reviews:
       created_at: 2026-12-25T19:57:23.694Z
       submitted_at: 2026-12-25T19:57:23.822404458Z
       checked_at: 2026-12-26T08:48:59.765444067Z
+    - id: 26404
+      source:
+        kind: oci
+        version: 1.23.0
+        ref: docker.io/logvar/danmu-api:1.23.0
+        revision: sha256:fb9989cfc8816eaa7a04897262fc212dbef47400d9619e45e78a0cc2f5d208b8
+        tag: 1.23.0
+        image: docker.io/logvar/danmu-api
+      fingerprint: sha256:78fef818183de270b790ed60416bbb96772e2fe780433d672e60bcd7bc47ad35
+      application_version: 1.23.0
+      lpk_sha256: 81b95c543d0144798f8cc5c2e89d5f975dfe1a0dc2434038fa4fad92dd42c868
+      status: waiting
+      created_at: 2026-12-26T18:56:52.345Z
+      submitted_at: 2026-12-26T18:56:52.496602497Z
+      checked_at: 2026-12-26T18:56:52.496603186Z
