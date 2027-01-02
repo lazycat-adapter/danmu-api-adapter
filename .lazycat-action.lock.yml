@@ -1,28 +1,28 @@
 version: 2
 source:
     kind: oci
-    version: 1.23.0
-    ref: docker.io/logvar/danmu-api:1.23.0
-    revision: sha256:fb9989cfc8816eaa7a04897262fc212dbef47400d9619e45e78a0cc2f5d208b8
-    tag: 1.23.0
+    version: 1.23.1
+    ref: docker.io/logvar/danmu-api:1.23.1
+    revision: sha256:6edb08950de735af3ac40e3b4c5776f0beffaf4929402617319f65a00bed662e
+    tag: 1.23.1
     image: docker.io/logvar/danmu-api
-fingerprint: sha256:78fef818183de270b790ed60416bbb96772e2fe780433d672e60bcd7bc47ad35
-status: submitted
+fingerprint: sha256:f10d69f34b7b0b725aba6eb369a3fbe5f5a60b5c4c6bdb8bbfcdb5dec7ea46c7
+status: packaged
 images:
     - id: danmu
-      source_ref: docker.io/logvar/danmu-api:1.23.0@sha256:fb9989cfc8816eaa7a04897262fc212dbef47400d9619e45e78a0cc2f5d208b8
-      source_digest: sha256:fb9989cfc8816eaa7a04897262fc212dbef47400d9619e45e78a0cc2f5d208b8
-      runtime_ref: registry.lazycat.cloud/peter/logvar/danmu-api:228bb0742bbfc4ef
+      source_ref: docker.io/logvar/danmu-api:1.23.1@sha256:6edb08950de735af3ac40e3b4c5776f0beffaf4929402617319f65a00bed662e
+      source_digest: sha256:6edb08950de735af3ac40e3b4c5776f0beffaf4929402617319f65a00bed662e
+      runtime_ref: registry.lazycat.cloud/peter/logvar/danmu-api:1a8af79918305764
 application:
     package: cloud.lazycat.app.danmu-api
-    version: 1.23.0
-    lpk_sha256: 81b95c543d0144798f8cc5c2e89d5f975dfe1a0dc2434038fa4fad92dd42c868
+    version: 1.23.1
+    lpk_sha256: e6af83dc82ab2b8aae6383b6c6c90628b046581925227fbcc8c4d26c8f04a944
     changelog: |-
         <!-- lang:zh -->
-        同步上游 Docker 镜像 `logvar/danmu-api:1.23.0` 至懒猫商店版本 1.23.0。
+        同步上游 Docker 镜像 `logvar/danmu-api:1.23.1` 至懒猫商店版本 1.23.1。
         <!-- lang:en -->
-        Update upstream Docker image `logvar/danmu-api:1.23.0` to LazyCat Store version 1.23.0.
-packaged_at: 2026-12-26T18:56:32.268437561Z
+        Update upstream Docker image `logvar/danmu-api:1.23.1` to LazyCat Store version 1.23.1.
+packaged_at: 2027-01-02T09:22:49.331437429Z
 reviews:
     - id: 26298
       source:
